@@ -1,0 +1,65 @@
+body{
+  background-color: black;
+  color: white;
+  margin: 0;
+}
+
+.navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px;
+}
+
+.logo{
+  width: 100px;
+}
+
+#banner{
+  height: 400px;
+  padding: 150px 30px;
+  background-size: cover;
+}
+
+.row{
+  margin-left: 20px;
+}
+
+.row-posters{
+  display: flex;
+  overflow-x: scroll;
+}
+
+.row-posters img{
+  width: 200px;
+  margin-right: 10px;
+  transition: transform 0.3s;
+}
+
+.row-posters img:hover{
+  transform: scale(1.1);
+}
+.form-container
+{
+    width: 300px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+input
+{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button
+{
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+  

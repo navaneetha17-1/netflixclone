@@ -1,0 +1,24 @@
+.error-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  min-height: 200px;
+}
+
+.error-content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.error-content h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #e50914;
+}
+
+.error-content p {
+  font-size: 1.1rem;
+  color: #999;
+  line-height: 1.6;
+}
